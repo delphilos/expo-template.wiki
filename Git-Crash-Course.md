@@ -1,4 +1,4 @@
-# ⚡ Overview
+## ⚡ Overview
 Git is a code version control tool that allows us to collaborate on code together in a seamless and safe way. Git can be visualized as a working tree, where the main branch is the trunk and there are other smaller branches that come in and out of the trunk. This wiki will illustrate several commands and practices that may be used by developers in our workflow. **There are many ways to do the same task with git**, for instance, one may be able to merge with a command in the terminal locally, through the UI on the repository website, or through VSCode. **We will illustrate just a few ways to help get you started with the basic commands.**
 
 ## 💯 Common Commands
@@ -48,15 +48,36 @@ _**Pushing to the remote origin:**_
 # To push an existing branch
 git push
 # To push to a new branch that does not exist remotely
-git push origin [new-branch-name]
+git push -u origin [new-branch-name]
 ```
 
 ## 🌟 Common Flows and Best Practices
-* Starting Out: initialize the expo template using the expo command, pushing and setting upstream for a new repo. Or cloning another repo locally, setting the upstream branch.
-* add, commit, push: talk about general rules about how much you should commit. This is for pushing by the end of everyday
-* Branching and setting upstream branch: 
-*
+### Starting Out
+If you are trying to initialize a new repository, using our expo template.
+```
+# Need to write commands: using the expo command, pushing and setting upstream for a new repo. Or cloning another repo locally, setting the upstream branch.
+```
+### Creating a new branch and setting an upstream branch
+```
+# First, make sure to checkout the branch you want to branch off of
+git checkout [original-branch-name]
+# Second, create your new branch off of this original branch
+git checkout -b [new-branch-name]
+# Finally, create this upstream branch on the remote origin
+git push -u origin [new-branch-name]
+```
+### Typical Workflow
+When you are typically writing code, make sure to add and commit your changes often, labeling the commit with a message that concisely describes the change or progress in the commit. Generally, each commits should not be over 100 lines of code. Finally, you should push your code to the remote origin at least once a day to save your progress. When there are significant changes that need to be merged into the original branch, you can then create a Pull Request under the Pull Requests tab on the repository on github.
+```
+# After writing changes to your file, add it to be staged
+git add [file-name]
+# Then, commit your changes
+git commit -m "Write a short, concise description"
+# After a couple of hours, or at the end of the day
+git push
+# If necessary, then go to the web portal on github and create a PR.
+``` 
 
 
-## Resources
+## 🔗 Resources
 * [Cheat Sheet Reference](https://www.hostinger.com/tutorials/basic-git-commands)
