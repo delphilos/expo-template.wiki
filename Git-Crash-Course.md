@@ -55,7 +55,14 @@ git push -u origin [new-branch-name]
 ### Starting Out
 If you are trying to initialize a new repository, using our expo template.
 ```
-# Need to write commands: using the expo command, pushing and setting upstream for a new repo. Or cloning another repo locally, setting the upstream branch.
+# Initialize a repository in your desired local directory
+expo init --template maet-expo-template
+# Go to github.com and create a repository on the web portal. 
+# Do not initialize the repository with a README and copy their commands to initialize a repository from the command line. 
+# These commands will look something like the following:
+git remote add origin username@host:/path/to/repository
+git branch -M main
+git push -u origin main
 ```
 ### Creating a new branch and setting an upstream branch
 ```
