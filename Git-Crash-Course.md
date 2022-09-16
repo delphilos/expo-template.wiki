@@ -43,6 +43,14 @@ _**Create a new branch off the branch you are currently on:**_
 ```
 git checkout -b [new-branch-name]
 ```
+_**Updating your local repository from the remote one:**_
+```
+git pull
+```
+_**Merging a local branch into the local active one.:**_
+```
+git merge [branch-name]
+```
 _**Pushing to the remote origin:**_
 ```
 # To push an existing branch
@@ -68,7 +76,9 @@ git push -u origin main
 ```
 # First, make sure to checkout the branch you want to branch off of
 git checkout [original-branch-name]
-# Second, create your new branch off of this original branch
+# Second, make sure that this local branch is updated from the remote branch
+git pull
+# Third, create your new branch off of this original branch
 git checkout -b [new-branch-name]
 # Finally, create this upstream branch on the remote origin
 git push -u origin [new-branch-name]
