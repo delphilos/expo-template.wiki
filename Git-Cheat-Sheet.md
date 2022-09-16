@@ -17,6 +17,7 @@ git clone username@host:/path/to/repository
 
 
 ## Common Flows and Best Practices
+* Starting Out: initialize the expo template using the expo command, pushing and setting upstream for a new repo. Or cloning another repo locally, setting the upstream branch.
 * add, commit, push: talk about general rules about how much you should commit. This is for pushing by the end of everyday
 * Branching and setting upstream branch: 
 *
